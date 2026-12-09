@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/html">
+<html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-52JL50LKF2"></script>
@@ -15,20 +15,34 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QTAM – Solution Architecture Method for Developers and Tech Leads</title>
     <meta name="description"
-          content="A streamlined software architecture method for developers, tech leads, and architects – get clear steps for real-world results. Learn more and access the full 2-hour Udemy course.">
+          content="A lean architecture method in six actions: from a stakeholder's question to a plan your teams can deliver. Free tools and a 3-hour course.">
     <meta name="author" content="Thibault Morin">
-    <meta name="keywords"
-          content="architecture, technical architecture, TOGAF, ADM, agile architecture, software architecture, business architecture, information systems architecture, technology architecture, QTAM">
-    <meta property="og:title"
-          content="Quick Technical Architecture Method – Agile Architecture Framework for Developers">
+    <link rel="canonical" href="https://qtam.morin.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="QTAM">
+    <meta property="og:title" content="QTAM – Solution Architecture Method for Developers and Tech Leads">
     <meta property="og:description"
-          content="A streamlined software architecture method for developers, tech leads, and architects – get clear steps for real-world results. Learn more and access the full 2-hour Udemy course.">
+          content="A lean architecture method in six actions: from a stakeholder's question to a plan your teams can deliver. Free tools and a 3-hour course.">
+    <meta property="og:url" content="https://qtam.morin.io/">
     <meta property="og:image" content="https://qtam.morin.io/qtam-title-a.png">
-    <meta property="og:url" content="https://qtam.morin.io">
+    <meta property="og:image:width" content="2344">
+    <meta property="og:image:height" content="1319">
+    <meta property="og:image:alt"
+          content="Quick Technical Architecture Method: Vision, Business, Information System, Technology, Work Packages, Course of Action">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#ffffff">
-    <title>Quick Technical Architecture Method – Agile Architecture Framework for Developers</title>
+    <meta name="twitter:title" content="QTAM – Solution Architecture Method for Developers and Tech Leads">
+    <meta name="twitter:description"
+          content="A lean architecture method in six actions: from a stakeholder's question to a plan your teams can deliver. Free tools and a 3-hour course.">
+    <meta name="twitter:image" content="https://qtam.morin.io/qtam-title-a.png">
+    <meta name="twitter:image:alt"
+          content="Quick Technical Architecture Method: Vision, Business, Information System, Technology, Work Packages, Course of Action">
+    <meta name="theme-color" content="#2e3440">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Lato:wght@400;700&family=Red+Hat+Mono:wght@500&display=swap"
+          rel="stylesheet">
     <link href="./style.css" rel="stylesheet">
     <link rel="icon" type="image/png" href="./favicons/favicon-96x96.png" sizes="96x96"/>
     <link rel="icon" type="image/svg+xml" href="./favicons/favicon.svg"/>
@@ -39,425 +53,483 @@
 </head>
 <body>
 
-<header class="py-5 bg-body-tertiary">
-    <div class="my-5">
-        <div class="container">
-            <h1 class="display-5 fw-bold text-body-emphasis">Quick Technical Architecture Method (QTAM)</h1>
-            <p class="lead">Ditch the guesswork. Master a real-world architecture method built for developers and tech
-                leads—clear steps, fast results, real impact.</p>
-            <div class="d-block d-lg-inline-block mt-3 me-0 me-lg-3">
-                <a target="_blank" class="btn btn-primary btn-lg d-block d-lg-inline-block"
-                   onclick="gtag('event', 'click', {event_category: 'CTA',event_label: 'Udemy 35% Off CTA'})"
-                   aria-label="Enroll in QTAM course on Udemy with 35% off"
-                   href="https://www.udemy.com/course/quick-technical-architecture-method/?couponCode=681D61F8775089278FBA">
-                    👉 Start Learning Now – Get 35% Off
-                </a>
-            </div>
-            <div class="d-block d-lg-inline-block mt-3">
-                <a class="btn btn-primary btn-lg d-block d-lg-inline-block" href="#resources">
-                    📦 Get the Method & Tools
-                </a>
-            </div>
-        </div>
-    </div>
-</header>
+<a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
 
-<article id="what-is-qtam" class="py-5">
-    <div class="container">
-        <h2>✅ What Is QTAM?</h2>
-        <p>
-            The <strong>Quick Technical Architecture Method (QTAM)</strong> is a streamlined approach to
-            architecture work—perfect for technical professionals who need to move fast, stay clear, and
-            align with stakeholders.
-        </p>
-        <p>
-            Inspired by the TOGAF® ADM but redesigned for real-world agility, QTAM breaks down architectural
-            analysis into <strong>6 focused actions</strong>.
-        </p>
+<main id="main" tabindex="-1">
 
-        <div class="row">
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>🎯 1. Design the Architecture Vision</strong><br>
-                    Define the purpose, scope, and stakeholders. Establish the "why" behind the architecture
-                    effort and align expectations early.<br>
-                    ✅ <em>Clarifies goals and aligns expectations upfront.</em>
-                </p>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>🏢 2. Design the Business Architecture</strong><br>
-                    Map the business context. Understand the value chain, impacted roles, and how
-                    architecture influences business operations.<br>
-                    ✅ <em>Captures the business view to ensure relevance and alignment.</em>
-                </p>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>🧩 3. Design the Information Systems Architecture</strong><br>
-                    Identify the key applications and data flows. Ensure information systems support the
-                    targeted business change.<br>
-                    ✅ <em>Connects the business vision to system behaviors and data flows.</em>
-                </p>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>🔌 4. Design the Technology Architecture</strong><br>
-                    Define the infrastructure and technologies. Explore implementation options and assess
-                    feasibility.<br>
-                    ✅ <em>Aligns technical choices with operational and project constraints.</em>
-                </p>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>📦 5. Consolidate the Work Packages</strong><br>
-                    Translate analysis into tangible work. Group gaps and tasks into actionable packages
-                    with effort and dependencies.<br>
-                    ✅ <em>Turns insights into plans your teams can act on.</em>
-                </p>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-                <p>
-                    <strong>🧭 6. Design the Course of Action</strong><br>
-                    Build the transformation roadmap. Sequence work packages, define milestones, and
-                    identify risks.<br>
-                    ✅ <em>Provides stakeholders with a clear, value-driven implementation plan.</em>
-                </p>
-            </div>
-        </div>
-    </div>
-</article>
-
-<article id="follow-us" class="py-5 bg-body-tertiary">
-    <div class="container text-center">
-        <h2>🔗 Follow Us</h2>
-        <p class="mb-4">Stay up to date with QTAM tips, new resources, and community updates:</p>
-        <div class="d-flex justify-content-center gap-4">
-            <a href="https://www.youtube.com/@qtam-method" target="_blank" aria-label="QTAM on YouTube"
-               onclick="gtag('event', 'click', {event_category: 'social',event_label: 'youtube'})"
-               class="btn btn-outline-danger btn-lg d-flex align-items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a2.994 2.994 0 0 0-2.107-2.117C19.228 3.5 12 3.5 12 3.5s-7.228 0-9.391.569A2.994 2.994 0 0 0 .502 6.186C0 8.36 0 12 0 12s0 3.64.502 5.814a2.994 2.994 0 0 0 2.107 2.117C4.772 20.5 12 20.5 12 20.5s7.228 0 9.391-.569a2.994 2.994 0 0 0 2.107-2.117C24 15.64 24 12 24 12s0-3.64-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                YouTube
-            </a>
-            <a href="https://www.linkedin.com/company/qtam-method" target="_blank" aria-label="QTAM on LinkedIn"
-               onclick="gtag('event', 'click', {event_category: 'social',event_label: 'linkedin-company'})"
-               class="btn btn-outline-primary btn-lg d-flex align-items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.04 0 3.601 2.002 3.601 4.604v5.592z"/></svg>
-                LinkedIn
-            </a>
-        </div>
-    </div>
-</article>
-
-<article id="articles" class="py-5">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-md-6">
-                <h2>Articles</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        ⏱️
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-5f91'})"
-                           href="https://dev.to/tmorin/architecture-under-pressure-why-i-created-qtam-a-field-tested-shortcut-5f91">
-                            Architecture Under Pressure: Why I Created QTAM (A Field-Tested Shortcut)</a>
-                    </li>
-                    <li>
-                        🎯
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-3dih'})"
-                           href="https://dev.to/tmorin/the-3-questions-that-make-or-break-your-architecture-effort-3dih">
-                            The 3 Questions That Make or Break Your Architecture Effort</a>
-                    </li>
-                    <li>
-                        🧱
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-1db6'})"
-                           href="https://dev.to/tmorin/architecture-diagrams-alone-are-useless-heres-what-you-actually-need-1db6">
-                            Architecture Diagrams Alone Are Useless. Here’s What You Actually Need</a>
-                    </li>
-                    <li>
-                        📄
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-36c1'})"
-                           href="https://dev.to/tmorin/making-architecture-count-why-i-created-the-architecture-work-template-36c1">
-                            Making Architecture Count: Why I Created the Architecture Work Template</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h2>Architecture Canvas Series</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        🗑️
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-20cd'})"
-                           href="https://dev.to/tmorin/ditch-the-docs-architect-smarter-in-one-page-20cd">
-                            Ditch the Docs: Architect Smarter in One Page</a>
-                    </li>
-                    <li>
-                        🏢
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-3h6n'})"
-                           href="https://dev.to/tmorin/if-youre-guessing-what-stakeholders-want-youre-already-behind-3h6n">
-                            If You’re Guessing What Stakeholders Want, You’re Already Behind</a>
-                    </li>
-                    <li>
-                        🤔
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4hc0'})"
-                           href="https://dev.to/tmorin/if-your-architecture-ignores-the-business-its-already-broken-4hc0">
-                            If Your Architecture Ignores the Business, It’s Already Broken</a>
-                    </li>
-                    <li>
-                        🗓️
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4dno'})"
-                           href="https://dev.to/tmorin/if-your-architecture-doesnt-shape-execution-its-just-diagrams-4dno">
-                            If Your Architecture Doesn’t Shape Execution, It’s Just Diagrams</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h2>Myths - Understanding What Architecture Work Really Is</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-285e'})"
-                           href="https://dev.to/tmorin/myth-1-architecture-isnt-just-diagrams-285e">
-                            Myth #1: Architecture is just making diagrams</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-29c2'})"
-                           href="https://dev.to/tmorin/myth-2-you-only-need-architecture-work-for-big-transformation-programs-29c2">
-                            Myth #2: You only need architecture work for big transformation programs</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-j00'})"
-                           href="https://dev.to/tmorin/myth-3-stakeholder-alignment-is-optional-just-deliver-the-tech-j00">
-                            Myth #3: Stakeholder alignment is optional – just deliver the tech</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h2>Myths - Getting Scope & Domains Right</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-oj4'})"
-                           href="https://dev.to/tmorin/myth-4-scope-just-means-project-boundaries-set-it-once-and-forget-it-oj4">
-                            Myth #4: Scope just means project boundaries – set it once and forget it</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4kpc'})"
-                           href="https://dev.to/tmorin/myth-5-architecture-domains-are-just-theory-you-can-ignore-them-4kpc">
-                            Myth #5: Architecture domains are just theory – you can ignore them</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-52al'})"
-                           href="https://dev.to/tmorin/myth-6-you-can-define-objectives-without-checking-if-they-match-the-scope-52al">
-                            Myth #6: You can define objectives without checking if they match the scope</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h2>Myths - Using the Right Method</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-8cb'})"
-                           href="https://dev.to/tmorin/myth-7-frameworks-like-togaf-are-too-heavy-so-we-dont-need-a-method-8cb">
-                            Myth #7: Frameworks like TOGAF are too heavy, so we don't need a method</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4idk'})"
-                           href="https://dev.to/tmorin/myth-8-we-can-skip-defining-scope-and-objectives-to-save-time-4idk">
-                            Myth #8: We can skip defining scope and objectives to save time</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-35mm'})"
-                           href="https://dev.to/tmorin/myth-9-gap-analysis-is-only-for-compliance-projects-35mm">
-                            Myth #9: Gap analysis is only for compliance projects</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-279n'})"
-                           href="https://dev.to/tmorin/myth-10-architecture-outcomes-are-abstract-they-dont-impact-delivery-279n">
-                            Myth #10: Architecture outcomes are abstract – they don't impact delivery</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h2>Myths - Misusing Deliverables</h2>
-                <ul class="list-unstyled">
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-507l'})"
-                           href="https://dev.to/tmorin/myth-11-deliverables-are-just-documents-for-compliance-507l">
-                            Myth #11: Deliverables are just documents for compliance</a>
-                    </li>
-                    <li>
-                        💥
-                        <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4ifd'})"
-                           href="https://dev.to/tmorin/myth-12-all-deliverables-should-be-detailed-from-the-start-4ifd">
-                            Myth #12: All deliverables should be detailed from the start</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-6 d-none">
-                <h2>Myths - Overcomplicating the Process</h2>
-                <ul class="list-unstyled">
-                </ul>
-            </div>
-            <div class="col-md-6 d-none">
-                <h2>Myths - Ignoring External Factors</h2>
-                <ul class="list-unstyled">
-                </ul>
-            </div>
-        </div>
-    </div>
-</article>
-
-<article id="course-presentation" class="py-5 bg-body-tertiary">
-    <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <h2>🎓 Go Deeper with the Online Course</h2>
-            </div>
-            <div class="col-lg-6">
-                <div class="yt-container mt-2 mb-2 mb-lg-0">
-                    <iframe src="https://www.youtube.com/embed/YAMxw3fJsvw?si=wMWrhG9mu9pas_qr"
-                            title="YouTube video player" style="border: 0;" class="yt-embed"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <header id="top" class="hero py-4 py-lg-5">
+        <div class="container my-lg-4">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold text-body-emphasis">QTAM – Solution Architecture Method for Developers
+                        and Tech Leads</h1>
+                    <p class="lead">A lean architecture method in six actions: from a stakeholder's question to a plan
+                        your teams can deliver.</p>
+                    <p class="text-body-secondary">Created by Thibault Morin, from 15+ years of architecture work in the
+                        field.</p>
+                    <div class="d-grid gap-3 d-lg-flex mt-4">
+                        <a target="_blank" rel="noopener" class="btn btn-primary btn-lg"
+                           onclick="gtag('event', 'click', {event_category: 'CTA',event_label: 'Udemy CTA'})"
+                           href="https://www.udemy.com/course/quick-technical-architecture-method/">
+                            Take the 3-hour course<span class="visually-hidden"> on Udemy (opens in new tab)</span>
+                        </a>
+                        <a class="btn btn-outline-primary btn-lg" href="#resources">
+                            Get the free method &amp; tools
+                        </a>
+                    </div>
                 </div>
-                <a target="_blank" class="btn btn-primary btn-lg d-block mt-2 mb-2 mb-lg-0"
-                   onclick="gtag('event', 'click', {event_category: 'CTA',event_label: 'Udemy 35% Off CTA'})"
-                   aria-label="Enroll in QTAM course on Udemy with 35% off"
-                   href="https://www.udemy.com/course/quick-technical-architecture-method/?couponCode=681D61F8775089278FBA">
-                    👉 Start Learning Now – Get 35% Off
-                </a>
-            </div>
-            <div class="col-lg-6">
-                <p>
-                    If you&#8217;re ready to <strong>master QTAM</strong> and apply it with confidence, clarity, and
-                    impact…
-                </p>
-                <p>
-                    Join the full <strong>Quick Technical Architecture Method</strong> course:
-                </p>
-                <p>
-                    ✅ Full breakdown of the 6 actions<br>
-                    ✅ Real-world examples and case studies<br>
-                    ✅ Expert guidance from 15+ years of experience<br>
-                    ✅ Templates, diagrams, stakeholder strategies, and more
-                </p>
-                <p>👤 Who Should Take This Course?</p>
-                <p>
-                    ✅ Senior Developers – structure your thinking and win stakeholder trust<br>
-                    ✅ Technical Leads – align your team with business value faster<br>
-                    ✅ IT Architects – master a proven method to stay effective under pressure
-                </p>
+                <div class="col-lg-6">
+                    <figure class="canvas-frame mb-0">
+                        <img src="./resources/The-Architecture-Work-Canvas.annotated.0.2.png"
+                             width="1163" height="816" loading="lazy" class="img-fluid"
+                             alt="The Architecture Work Canvas, annotated: one page that walks through the vision, the business, the information systems, the technology, the work packages and the course of action.">
+                        <figcaption class="caption mt-2 text-center">The Architecture Work Canvas – one page to align
+                            your stakeholders
+                        </figcaption>
+                    </figure>
+                </div>
             </div>
         </div>
-    </div>
-</article>
+    </header>
 
-<article id="resources" class="py-5">
-    <div class="container">
-        <h2>📦 Get the Method &amp; Tools</h2>
-        <p>Use QTAM right now with these free, ready-to-use resources:</p>
-        <ul>
-            <li class="mb-2">
-                <strong>The Quick Technical Architecture Method</strong><br>
-                A complete introduction to the method, its structure, and how to apply it.<br>
-                <ul class="list-inline">
-                    <li class="list-inline-item">
-                        📄
-                        <a href="./resources/The-Quick-Technical-Architecture-Method.0.2.pdf"
-                           onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-refrence-pdf'})"
-                           target="_blank">
-                            Download Now (PDF)
-                        </a>
-                    </li>
-                    <li class="list-inline-item">
-                        🌐
-                        <a href="./resources/The-Quick-Technical-Architecture-Method.0.2.html"
-                           onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-refrence-html'})"
-                           target="_blank">
-                            Read it online
-                        </a>
-                    </li>
-                </ul>
-            </li>
-            <li class="mb-2">
-                <strong>The Architecture Work Template</strong><br>
-                A structured document to guide and capture your architecture work.<br>
-                <ul class="list-inline">
-                    <li class="list-inline-item">
-                        📄
-                        <a href="./resources/The-Architecture-Work-Template.0.3.pdf"
-                           onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-template-pdf'})"
-                           target="_blank">
-                            Download Now (PDF)
-                        </a>
-                    </li>
-                    <li class="list-inline-item">
-                        🌐
-                        <a href="./resources/The-Architecture-Work-Template.0.3.html"
-                           onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-template-html'})"
-                           target="_blank">
-                            Read it online
-                        </a>
-                    </li>
-                </ul>
-            </li>
-            <li class="mb-2">
-                <strong>The Architecture Work Canvas</strong><br>
-                A one-page summary tool to align stakeholders quickly and clearly.<br>
-                <ul class="list-inline">
-                    <li class="list-inline-item">
-                        📄
-                        <a href="./resources/The-Architecture-Work-Canvas.annotated.0.2.pdf"
-                           onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-pdf'})"
-                           target="_blank">
-                            Download Now (PDF)
-                        </a>
-                    </li>
-                </ul>
-            </li>
-        </ul>
-    </div>
-</article>
+    <section id="what-is-qtam" class="py-5 bg-body-tertiary" aria-labelledby="what-is-qtam-title">
+        <div class="container">
+            <h2 id="what-is-qtam-title"><span aria-hidden="true">🧭</span> What Is QTAM?</h2>
+            <p>
+                The <strong>Quick Technical Architecture Method (QTAM)</strong> is a lean method for architecture
+                work, made for developers and tech leads who need to move fast, stay clear, and keep stakeholders on
+                board.
+            </p>
+            <p>
+                Inspired by the TOGAF® ADM but cut down to what a project team needs, QTAM breaks architecture work
+                into <strong>six focused actions</strong>.
+            </p>
+            <p>
+                In the course, one running case goes from vision to roadmap: <strong>XYZ</strong>, a company that
+                wants its partners' staff to log in with their own company identity, across OIDC and SAMLv2.
+            </p>
 
-<footer>
-    <div class="container">
-        <p class="text-center text-muted">
-            © 2025 Quick Technical Architecture Method. All rights reserved.
+            <ol class="row g-3 list-unstyled mt-4 mb-0">
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">01</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">1. </span>Design the
+                                Architecture Vision</h3>
+                            <p class="small text-body-secondary mb-0">Define the purpose, scope, and stakeholders.
+                                Establish the "why" behind the effort and align expectations early.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">02</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">2. </span>Design the Business
+                                Architecture</h3>
+                            <p class="small text-body-secondary mb-0">Map the business context: the value chain, the
+                                impacted roles, and how the change affects daily operations.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">03</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">3. </span>Design the
+                                Information Systems Architecture</h3>
+                            <p class="small text-body-secondary mb-0">Identify the key applications and data flows, and
+                                check that they support the business change.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">04</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">4. </span>Design the
+                                Technology Architecture</h3>
+                            <p class="small text-body-secondary mb-0">Define the infrastructure and technologies.
+                                Compare the options and check they are feasible.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">05</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">5. </span>Consolidate the Work
+                                Packages</h3>
+                            <p class="small text-body-secondary mb-0">Turn the gaps into work packages your teams can
+                                pick up, with effort and dependencies.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="col-sm-6 col-lg-4">
+                    <div class="card action-card h-100">
+                        <div class="card-body">
+                            <span class="action-number" aria-hidden="true">06</span>
+                            <h3 class="h5 card-title mt-2"><span class="visually-hidden">6. </span>Design the Course of
+                                Action</h3>
+                            <p class="small text-body-secondary mb-0">Build the roadmap: sequence the work packages,
+                                set milestones, and name the risks.</p>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="course-presentation" class="py-5" aria-labelledby="course-title">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12">
+                    <h2 id="course-title"><span aria-hidden="true">🎓</span> Go Deeper with the 3-Hour Course</h2>
+                </div>
+                <div class="col-lg-6">
+                    <div class="yt-container">
+                        <iframe src="https://www.youtube.com/embed/YAMxw3fJsvw?si=wMWrhG9mu9pas_qr"
+                                title="QTAM course presentation video (YouTube)" style="border: 0;" class="yt-embed"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <p>
+                        <strong>Solution Architecture Method for Developers and Tech Leads</strong> is a 3-hour Udemy
+                        course that applies QTAM step by step. What you get:
+                    </p>
+                    <ul>
+                        <li>The six actions, each one applied to the XYZ case, from the first question to the
+                            roadmap.
+                        </li>
+                        <li>AI role plays with stakeholders in four sections: practise the meeting, not only the
+                            theory.
+                        </li>
+                        <li>Quizzes in each section and a 33-question practice exam.</li>
+                        <li>The Architecture Work Template and Canvas, the XYZ fact sheet, and an exercise to fill
+                            your own canvas.
+                        </li>
+                        <li>Guidance from Thibault Morin, 15+ years of architecture work in the field.</li>
+                    </ul>
+                    <p class="mb-2"><strong>Who is it for?</strong></p>
+                    <ul>
+                        <li>Senior developers: structure your thinking and win stakeholder trust.</li>
+                        <li>Tech leads: align your team with business value faster.</li>
+                        <li>Solution and IT architects: a repeatable method that holds under pressure.</li>
+                    </ul>
+                    <a target="_blank" rel="noopener" class="btn btn-primary btn-lg d-block d-lg-inline-block mt-2"
+                       onclick="gtag('event', 'click', {event_category: 'CTA',event_label: 'Udemy CTA'})"
+                       href="https://www.udemy.com/course/quick-technical-architecture-method/">
+                        Start learning now<span class="visually-hidden"> on Udemy (opens in new tab)</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="py-5 bg-body-tertiary" aria-labelledby="resources-title">
+        <div class="container">
+            <h2 id="resources-title"><span aria-hidden="true">📦</span> Get the Method &amp; Tools</h2>
+            <p>Use QTAM right now with these free, ready-to-use resources.</p>
+            <div class="row g-3">
+                <div class="col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">The Quick Technical Architecture Method <span
+                                    class="badge version-badge">v0.2</span></h3>
+                            <p class="small text-body-secondary">A complete introduction to the method, its structure,
+                                and how to apply it.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                   href="./resources/The-Quick-Technical-Architecture-Method.0.2.pdf"
+                                   onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-reference-pdf'})">
+                                    PDF<span class="visually-hidden"> of the method (opens in new tab)</span></a>
+                                <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                   href="./resources/The-Quick-Technical-Architecture-Method.0.2.html"
+                                   onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-reference-html'})">
+                                    Read online<span class="visually-hidden">: the method (opens in new tab)</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">The Architecture Work Template <span
+                                    class="badge version-badge">v0.3</span></h3>
+                            <p class="small text-body-secondary">A structured document to guide and capture your
+                                architecture work.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                   href="./resources/The-Architecture-Work-Template.0.3.pdf"
+                                   onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-template-pdf'})">
+                                    PDF<span class="visually-hidden"> of the template (opens in new tab)</span></a>
+                                <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                   href="./resources/The-Architecture-Work-Template.0.3.html"
+                                   onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-template-html'})">
+                                    Read online<span class="visually-hidden">: the template (opens in new tab)</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 card-title">The Architecture Work Canvas <span
+                                    class="badge version-badge">v0.2</span></h3>
+                            <p class="small text-body-secondary">A one-page summary to align stakeholders quickly and
+                                clearly.</p>
+                            <dl class="canvas-files mb-0">
+                                <dt class="small">Annotated</dt>
+                                <dd class="d-flex flex-wrap gap-2">
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.annotated.0.2.pdf"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-pdf'})">
+                                        PDF<span class="visually-hidden"> of the annotated canvas (opens in new tab)</span></a>
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.annotated.0.2.png"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-png'})">
+                                        PNG<span class="visually-hidden"> of the annotated canvas (opens in new tab)</span></a>
+                                </dd>
+                                <dt class="small">Blank, to fill in</dt>
+                                <dd class="d-flex flex-wrap gap-2">
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.plain.0.2.pdf"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-plain-pdf'})">
+                                        PDF<span class="visually-hidden"> of the blank canvas (opens in new tab)</span></a>
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.plain.0.2.png"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-plain-png'})">
+                                        PNG<span class="visually-hidden"> of the blank canvas (opens in new tab)</span></a>
+                                </dd>
+                                <dt class="small">Structure only</dt>
+                                <dd class="d-flex flex-wrap gap-2 mb-0">
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.structure.0.2.pdf"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-structure-pdf'})">
+                                        PDF<span class="visually-hidden"> of the canvas structure (opens in new tab)</span></a>
+                                    <a class="btn btn-outline-primary btn-dl" target="_blank" rel="noopener"
+                                       href="./resources/The-Architecture-Work-Canvas.structure.0.2.png"
+                                       onclick="gtag('event', 'click', {event_category: 'resource',event_label: 'qtam-canvas-structure-png'})">
+                                        PNG<span class="visually-hidden"> of the canvas structure (opens in new tab)</span></a>
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" class="py-5" aria-labelledby="articles-title">
+        <div class="container">
+            <h2 id="articles-title"><span aria-hidden="true">📝</span> Articles</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h3 class="h5">Why QTAM</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-5f91'})"
+                               href="https://dev.to/tmorin/architecture-under-pressure-why-i-created-qtam-a-field-tested-shortcut-5f91">
+                                Architecture Under Pressure: Why I Created QTAM (A Field-Tested Shortcut)</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-3dih'})"
+                               href="https://dev.to/tmorin/the-3-questions-that-make-or-break-your-architecture-effort-3dih">
+                                The 3 Questions That Make or Break Your Architecture Effort</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-1db6'})"
+                               href="https://dev.to/tmorin/architecture-diagrams-alone-are-useless-heres-what-you-actually-need-1db6">
+                                Architecture Diagrams Alone Are Useless: Here’s What You Actually Need</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-36c1'})"
+                               href="https://dev.to/tmorin/making-architecture-count-why-i-created-the-architecture-work-template-36c1">
+                                Making Architecture Count: Why I Created the Architecture Work Template</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h5">The Architecture Canvas Series</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-20cd'})"
+                               href="https://dev.to/tmorin/ditch-the-docs-architect-smarter-in-one-page-20cd">
+                                Ditch the Docs: Architect Smarter in One Page</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-3h6n'})"
+                               href="https://dev.to/tmorin/if-youre-guessing-what-stakeholders-want-youre-already-behind-3h6n">
+                                If You’re Guessing What Stakeholders Want, You’re Already Behind</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4hc0'})"
+                               href="https://dev.to/tmorin/if-your-architecture-ignores-the-business-its-already-broken-4hc0">
+                                If Your Architecture Ignores the Business, It’s Already Broken</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4dno'})"
+                               href="https://dev.to/tmorin/if-your-architecture-doesnt-shape-execution-its-just-diagrams-4dno">
+                                If Your Architecture Doesn’t Shape Execution, It’s Just Diagrams</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h5">Myths: What Architecture Work Really Is</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-285e'})"
+                               href="https://dev.to/tmorin/myth-1-architecture-isnt-just-diagrams-285e">
+                                Myth #1: Architecture Is Just Making Diagrams</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-29c2'})"
+                               href="https://dev.to/tmorin/myth-2-you-only-need-architecture-work-for-big-transformation-programs-29c2">
+                                Myth #2: You Only Need Architecture Work for Big Transformation Programs</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-j00'})"
+                               href="https://dev.to/tmorin/myth-3-stakeholder-alignment-is-optional-just-deliver-the-tech-j00">
+                                Myth #3: Stakeholder Alignment Is Optional – Just Deliver the Tech</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h5">Myths: Getting Scope and Domains Right</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-oj4'})"
+                               href="https://dev.to/tmorin/myth-4-scope-just-means-project-boundaries-set-it-once-and-forget-it-oj4">
+                                Myth #4: Scope Just Means Project Boundaries – Set It Once and Forget It</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4kpc'})"
+                               href="https://dev.to/tmorin/myth-5-architecture-domains-are-just-theory-you-can-ignore-them-4kpc">
+                                Myth #5: Architecture Domains Are Just Theory – You Can Ignore Them</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-52al'})"
+                               href="https://dev.to/tmorin/myth-6-you-can-define-objectives-without-checking-if-they-match-the-scope-52al">
+                                Myth #6: You Can Define Objectives Without Checking If They Match the Scope</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h5">Myths: Using the Right Method</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-8cb'})"
+                               href="https://dev.to/tmorin/myth-7-frameworks-like-togaf-are-too-heavy-so-we-dont-need-a-method-8cb">
+                                Myth #7: Frameworks Like TOGAF Are Too Heavy, So We Don’t Need a Method</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4idk'})"
+                               href="https://dev.to/tmorin/myth-8-we-can-skip-defining-scope-and-objectives-to-save-time-4idk">
+                                Myth #8: We Can Skip Defining Scope and Objectives to Save Time</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-35mm'})"
+                               href="https://dev.to/tmorin/myth-9-gap-analysis-is-only-for-compliance-projects-35mm">
+                                Myth #9: Gap Analysis Is Only for Compliance Projects</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-279n'})"
+                               href="https://dev.to/tmorin/myth-10-architecture-outcomes-are-abstract-they-dont-impact-delivery-279n">
+                                Myth #10: Architecture Outcomes Are Abstract – They Don’t Impact Delivery</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="h5">Myths: Misusing Deliverables</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-507l'})"
+                               href="https://dev.to/tmorin/myth-11-deliverables-are-just-documents-for-compliance-507l">
+                                Myth #11: Deliverables Are Just Documents for Compliance</a>
+                        </li>
+                        <li>
+                            <a onclick="gtag('event', 'click', {event_category: 'article',event_label: 'devto-4ifd'})"
+                               href="https://dev.to/tmorin/myth-12-all-deliverables-should-be-detailed-from-the-start-4ifd">
+                                Myth #12: All Deliverables Should Be Detailed from the Start</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="follow-us" class="py-5 bg-body-tertiary" aria-labelledby="follow-us-title">
+        <div class="container text-center">
+            <h2 id="follow-us-title"><span aria-hidden="true">🔗</span> Follow QTAM</h2>
+            <p class="mb-4">Tips, new resources, and course updates.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="https://www.youtube.com/@qtam-method" target="_blank" rel="noopener"
+                   onclick="gtag('event', 'click', {event_category: 'social',event_label: 'youtube'})"
+                   class="btn btn-youtube btn-lg d-flex align-items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a2.994 2.994 0 0 0-2.107-2.117C19.228 3.5 12 3.5 12 3.5s-7.228 0-9.391.569A2.994 2.994 0 0 0 .502 6.186C0 8.36 0 12 0 12s0 3.64.502 5.814a2.994 2.994 0 0 0 2.107 2.117C4.772 20.5 12 20.5 12 20.5s7.228 0 9.391-.569a2.994 2.994 0 0 0 2.107-2.117C24 15.64 24 12 24 12s0-3.64-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    YouTube<span class="visually-hidden"> channel of QTAM (opens in new tab)</span>
+                </a>
+                <a href="https://www.linkedin.com/company/qtam-method" target="_blank" rel="noopener"
+                   onclick="gtag('event', 'click', {event_category: 'social',event_label: 'linkedin-company'})"
+                   class="btn btn-linkedin btn-lg d-flex align-items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.04 0 3.601 2.002 3.601 4.604v5.592z"/></svg>
+                    LinkedIn<span class="visually-hidden"> page of QTAM (opens in new tab)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="py-4">
+    <div class="container text-center text-body-secondary small">
+        <p class="mb-1">
+            © 2025–2026 QTAM – Quick Technical Architecture Method. All rights reserved.
         </p>
-        <p class="text-center text-muted">
+        <p class="mb-0">
             Created by
-            <a href="https://www.linkedin.com/in/thibaultmorin"
-               onclick="gtag('event', 'click', {event_category: 'social',event_label: 'linkedin'})"
-               target="_blank">Thibault Morin</a>
+            <a href="https://www.linkedin.com/in/thibaultmorin" target="_blank" rel="noopener"
+               onclick="gtag('event', 'click', {event_category: 'social',event_label: 'linkedin'})">Thibault
+                Morin<span class="visually-hidden"> (opens in new tab)</span></a>
         </p>
     </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-        crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
-        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
-        crossorigin="anonymous"></script>
 <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Course",
-        "name": "Quick Technical Architecture Method (QTAM)",
-        "description": "Master a real-world architecture method built for developers and tech leads—clear steps, fast results, real impact.",
+        "name": "QTAM – Solution Architecture Method for Developers and Tech Leads",
+        "description": "A lean architecture method in six actions: from a stakeholder's question to a plan your teams can deliver. One running case, AI role plays with stakeholders, quizzes and a practice exam.",
+        "url": "https://www.udemy.com/course/quick-technical-architecture-method/",
+        "inLanguage": "en",
+        "image": "https://qtam.morin.io/qtam-title-a.png",
+        "author": {
+            "@type": "Person",
+            "name": "Thibault Morin",
+            "url": "https://www.linkedin.com/in/thibaultmorin"
+        },
         "provider": {
             "@type": "Organization",
             "name": "Udemy",
-            "url": "https://www.udemy.com/course/quick-technical-architecture-method/?couponCode=681D61F8775089278FBA"
+            "sameAs": "https://www.udemy.com"
+        },
+        "offers": {
+            "@type": "Offer",
+            "category": "Paid",
+            "url": "https://www.udemy.com/course/quick-technical-architecture-method/"
+        },
+        "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "online",
+            "courseWorkload": "PT3H",
+            "instructor": {
+                "@type": "Person",
+                "name": "Thibault Morin"
+            }
         }
     }
 </script>

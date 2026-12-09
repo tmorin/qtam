@@ -1,23 +1,152 @@
 // Custom.scss
 // Option A: Include all of Bootstrap
 
-// Include any default variable overrides here (though functions won't be available)
+// Variable overrides (Nord palette, brand fonts), before the import.
+
+$nord-dark: #2e3440;
+$nord-gray: #4c566a;
+$nord-light: #eceff4;
+$nord-frost: #5e81ac;
+$nord-link: #4c6a92; // 5.5:1 on white, 4.8:1 on #eceff4
 
 $theme-colors: (
-        "primary": #81a1c1,
+        "primary": $nord-frost,
         "secondary": #8fbcbb,
         "tertiary": #d8dee9,
         "success": #a3be8c,
         "info": #88c0d0,
         "warning": #ebcb8b,
         "danger": #bf616a,
-        "light": #eceff4,
-        "dark": #2e3440
+        "light": $nord-light,
+        "dark": $nord-dark
 );
+
+$font-family-sans-serif: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace: "Red Hat Mono", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+$headings-font-weight: 700;
+$body-color: $nord-dark;
+$body-emphasis-color: $nord-dark;
+$link-color: $nord-link;
+$body-tertiary-bg: $nord-light;
+$btn-font-weight: 700;
 
 @import "./node_modules/bootstrap/scss/bootstrap";
 
 // Then add additional custom code here
+
+// Primary buttons: white text on Nord frost. 4:1, so they are only used large and bold (btn-lg, 20px bold).
+.btn-primary {
+  @include button-variant($nord-frost, $nord-frost,
+          $color: #fff, $hover-background: $nord-link, $hover-border: $nord-link, $hover-color: #fff,
+          $active-background: #435d80, $active-border: #435d80, $active-color: #fff,
+          $disabled-color: #fff);
+}
+
+// Outline buttons: text in the link color (contrast >= 4.5 on white and on #eceff4).
+.btn-outline-primary {
+  @include button-outline-variant($nord-link, $color-hover: #fff, $active-background: $nord-link, $active-border: $nord-link, $active-color: #fff);
+}
+
+// Social buttons, white text: YouTube 5.9:1, LinkedIn 5.7:1.
+.btn-youtube {
+  @include button-variant(#cc0000, #cc0000, $color: #fff, $hover-background: #a30000, $hover-border: #a30000, $hover-color: #fff,
+          $active-background: #8a0000, $active-border: #8a0000, $active-color: #fff);
+}
+
+.btn-linkedin {
+  @include button-variant(#0a66c2, #0a66c2, $color: #fff, $hover-background: #084f96, $hover-border: #084f96, $hover-color: #fff,
+          $active-background: #06407a, $active-border: #06407a, $active-color: #fff);
+}
+
+// Download buttons: at least 44 px high.
+.btn-dl {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Visible keyboard focus everywhere.
+:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid $nord-dark;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  top: .5rem;
+  left: .5rem;
+  z-index: 1000;
+  padding: .5rem 1rem;
+  background: #fff;
+  border-radius: $border-radius;
+}
+
+main:focus {
+  outline: none;
+}
+
+.caption {
+  font-family: "Bad Script", cursive;
+  font-size: 1.15rem;
+  color: $nord-gray;
+}
+
+.canvas-frame {
+  background: $nord-light;
+  padding: .75rem;
+  border-radius: $border-radius-lg;
+
+  img {
+    display: block;
+    margin: 0 auto;
+    border-radius: $border-radius;
+  }
+}
+
+.action-card {
+  border: 0;
+  box-shadow: 0 1px 3px rgba($nord-dark, .08);
+}
+
+.action-number {
+  display: block;
+  font-family: $font-family-monospace;
+  font-weight: 500;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: $nord-frost; // large text, 4:1 on white
+}
+
+.version-badge {
+  font-family: $font-family-monospace;
+  font-weight: 500;
+  color: $nord-dark;
+  background: $nord-light;
+  border: 1px solid #d8dee9;
+  vertical-align: middle;
+}
+
+.canvas-files {
+  dt {
+    font-weight: 700;
+    margin-top: .5rem;
+  }
+
+  dd {
+    margin-bottom: 0;
+  }
+}
+
+.article-list {
+  padding-left: 1.1rem;
+
+  li {
+    margin-bottom: .4rem;
+  }
+}
 
 .yt-container {
   position: relative;
